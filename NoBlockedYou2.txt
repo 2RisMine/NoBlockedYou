@@ -1,5 +1,5 @@
 ! Title: NoBlockedYou
-! Last modified: 15 Nov 2026
+! Last modified: 12 Dec 2026
 ! Homepage: https://github.com/2RisMine/NoBlockedYou
 ! This script is specifically for AdGuard!
 
@@ -67,12 +67,8 @@ idlixku.*##.lg\:px-12.sm\:px-6.px-4.sm\:my-6.my-4
 softkomik.*#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
 
 !shinigami
-@@||ads.shinigami.io^
-shinigami.*##.gap-4.md\:gap-4.md\:grid-cols-2.grid-cols-1.grid
-shinigami.*##.lg\:gap-4.gap-4.md\:grid-cols-1.grid-cols-1.grid
-shinigami.*#$#body, html { background-color: #000000 !important; }
-shinigami.*#%#//scriptlet('set-session-storage-item', 'showAdsGamePopup', 'true')
-shinigami.*#%#//scriptlet('prevent-setTimeout', '/adsContent|(?=.*Ye\()(?=.*t\.apply)(?=.*arguments:s)/', '300')
+shinigami.*##.strata-stack
+shinigami.*#%#//scriptlet('prevent-fetch', '/\/api\/content\/[^/]+\/blocks/')
 
 !samehadaku
 samehadaku.*###server > p
