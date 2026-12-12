@@ -1,5 +1,5 @@
 ! Title: NoBlockedYou
-! Last modified: 15 Nov 2026
+! Last modified: 12 Dec 2026
 ! Homepage: https://github.com/2RisMine/NoBlockedYou
 
 !anoboy
@@ -67,11 +67,8 @@ z2.idlixku.com#@#+js(no-fetch-if, method:HEAD)
 softkomik.*##+js(no-fetch-if, pagead2.googlesyndication.com)
 
 !shinigami
-@@||ads.shinigami.io^
-shinigami.*##.gap-4.md\:gap-4.md\:grid-cols-2.grid-cols-1.grid
-shinigami.*##.lg\:gap-4.gap-4.md\:grid-cols-1.grid-cols-1.grid
-shinigami.*##+js(set-session-storage-item, showAdsGamePopup, true)
-shinigami.*##+js(no-setTimeout-if, /adsContent|(?=.*Ye\()(?=.*t\.apply)(?=.*arguments:s)/, 300)
+shinigami.*##.strata-stack
+shinigami.*##+js(no-fetch-if, /\/api\/content\/[^/]+\/blocks/)
 
 !samehadaku
 samehadaku.*###server > p
